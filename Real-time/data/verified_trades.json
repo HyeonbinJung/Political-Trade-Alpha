@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "politician": "David J. Taylor",
+    "symbol": "MPC",
+    "asset_type": "STOCK",
+    "side": "BUY",
+    "trade_date": "2026-12-21",
+    "disclosure_date": "2026-12-28",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf",
+    "verified": true,
+    "verification_note": "Checked official House PTR 20038113 on 2026-12-29 11:58 EST: OH02 member David J. Taylor, Marathon Petroleum Corporation Common Stock (MPC) [ST], P, transaction 12/21/2026, notification 12/24/2026, $1,001–$15,000, filing status New, signed 12/28/2026; public disclosure date 12/28 corroborated by CongressScan. Account David Taylor Trust / Sardinia Ready Mix 401(k)."
+  }
+]
